@@ -24,6 +24,8 @@ collections:
             fields:
               - {label: Photo, name: image, widget: image}
               - {label: "Photo description (for screen readers)", name: alt, widget: string}
+              - {label: "Second photo", name: image_2, widget: image, required: false}
+              - {label: "Second photo description (for screen readers)", name: alt_2, widget: string, required: false}
               - {label: Caption, name: caption, widget: string}
           - {label: "Cooking classes heading", name: classes_heading, widget: string}
           - label: "Cooking classes"
@@ -32,6 +34,7 @@ collections:
             fields:
               - {label: Title, name: title, widget: string}
               - {label: Description, name: description, widget: text}
+              - {label: Note, name: note, widget: string, required: false, hint: "Optional highlighted line under the description."}
               - {label: "Link URL", name: link_url, widget: string}
               - {label: "Link text", name: link_text, widget: string, required: false}
           - {label: "Tickets note", name: classes_tickets_note, widget: string, hint: "Shown above the Buy tickets button at the end of Cooking classes."}
